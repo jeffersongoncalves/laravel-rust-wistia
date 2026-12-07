@@ -2,6 +2,10 @@
 
 # Laravel Rust Wistia
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-wistia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-wistia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-wistia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-wistia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-wistia?style=flat-square)](LICENSE.md)
+
 [Wistia](https://wistia.com/) Data API v1 client for [Laravel for Rust](https://laravel.com/rust): account, projects, medias, stats, visitors, events and captions.
 
 Rust port of [jeffersongoncalves/laravel-wistia](https://github.com/jeffersongoncalves/laravel-wistia). The PHP client logs and returns `null`/`false` on failure; here every failure is an `Err` with Wistia's status and message.
