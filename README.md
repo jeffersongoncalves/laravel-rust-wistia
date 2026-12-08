@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-wistia](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-wistia = "0.1"
+jeffersongoncalves-laravel-rust-wistia = "0.1"
 ```
 
 ```rust
